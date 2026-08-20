@@ -1,0 +1,32 @@
+{
+  "name": "Bản Đồ Tư Duy — Bão Trần",
+  "short_name": "Bản Đồ Tư Duy",
+  "description": "Ứng dụng vẽ bản đồ tư duy (mindmap) offline của Bão Trần.",
+  "lang": "vi",
+  "start_url": "./BanDo_Mindmap_v2.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4efe7",
+  "theme_color": "#c98a3b",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
